@@ -1,0 +1,71 @@
+SeeClap Media Server ‚Äî Licence d'utilisation (logiciel propri√©taire)
+Copyright ¬© 2026 See Apps Studio LLC. Tous droits r√©serv√©s.
+
+1. Propri√©t√©. SeeClap Media Server ‚Äî son code source, son code compil√©, ses images, ses textes et sa
+   documentation, ensemble ¬´ le Logiciel ¬ª ‚Äî appartient √† See Apps Studio LLC. Il n'est pas vendu :
+   son utilisation est conc√©d√©e sous licence.
+
+2. Ce qui est permis. Installer le Logiciel √† partir des t√©l√©chargements officiels de See Apps
+   Studio et l'utiliser pour servir vos propres m√©dias aux applications SeeClap de vos appareils,
+   avec votre compte SeeClap.
+
+3. Ce qui est interdit, sauf accord √©crit et pr√©alable de See Apps Studio LLC :
+   a. copier, modifier, traduire ou adapter le Logiciel, ou en tirer une ≈ìuvre d√©riv√©e ;
+   b. le d√©compiler, le d√©sassembler, en reconstituer le code source, ou contourner ses protections
+      (code compil√© ou brouill√©, acc√®s li√© au compte) ;
+   c. le louer, le vendre, le redistribuer ou le mettre √† disposition d'autres personnes ;
+   d. retirer ou modifier cette licence, les mentions de copyright ou les marques.
+
+4. Ce que la loi garantit malgr√© tout. Cette licence ne retire aucun des droits que la loi
+   applicable accorde √† l'utilisateur l√©gitime et qu'un contrat ne peut pas √©carter : en France,
+   l'article L122-6-1 du Code de la propri√©t√© intellectuelle ; dans l'Union europ√©enne, la directive
+   2009/24/CE. Ces exceptions ne s'exercent que dans leurs conditions l√©gales.
+
+5. Composants d'autres auteurs. Le Logiciel est livr√© avec des composants d'autres auteurs (par
+   exemple ffmpeg, whisper.cpp, Bergamot). Chacun reste sous sa propre licence, fournie avec lui ;
+   la pr√©sente licence ne s'y applique pas.
+
+6. Garantie. Le Logiciel est fourni ¬´ tel quel ¬ª, sans garantie, dans les limites permises par la
+   loi applicable.
+
+7. Fin de la licence. Tout manquement √† cette licence y met fin aussit√¥t : il faut alors cesser
+   d'utiliser le Logiciel et en effacer toutes les copies.
+
+Demandes d'autorisation : https://seeapps.studio
+En cas de diff√©rence entre les deux versions, la version fran√ßaise pr√©vaut.
+
+-----------------------------------------------------------------------------------------------
+
+SeeClap Media Server ‚Äî End-user licence (proprietary software)
+Copyright ¬© 2026 See Apps Studio LLC. All rights reserved.
+
+1. Ownership. SeeClap Media Server ‚Äî its source code, compiled code, images, texts and documentation,
+   together "the Software" ‚Äî belongs to See Apps Studio LLC. It is licensed, not sold.
+
+2. What is allowed. Installing the Software from See Apps Studio's official downloads and using
+   it to serve your own media to the SeeClap apps on your devices, with your SeeClap account.
+
+3. What is forbidden, unless See Apps Studio LLC agrees in writing beforehand:
+   a. copying, modifying, translating or adapting the Software, or making derivative works of it;
+   b. decompiling or disassembling it, reconstructing its source code, or circumventing its
+      protections (compiled or obfuscated code, account-bound access);
+   c. renting, selling, redistributing or making it available to anyone else;
+   d. removing or altering this licence, the copyright notices or the trademarks.
+
+4. What the law guarantees anyway. This licence takes away none of the rights that applicable law
+   grants the lawful user and that no contract may exclude: in France, article L122-6-1 of the Code
+   de la propri√©t√© intellectuelle; in the European Union, Directive 2009/24/EC. These exceptions
+   apply only under their legal conditions.
+
+5. Third-party components. The Software ships with components by other authors (for example
+   ffmpeg, whisper.cpp, Bergamot). Each stays under its own licence, provided with it; this licence
+   does not apply to them.
+
+6. Warranty. The Software is provided "as is", without warranty, to the extent permitted by
+   applicable law.
+
+7. Termination. Any breach of this licence ends it immediately: you must then stop using the
+   Software and delete every copy of it.
+
+Permission requests: https://seeapps.studio
+Should the two versions differ, the French version prevails.
