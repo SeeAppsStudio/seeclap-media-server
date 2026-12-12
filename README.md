@@ -29,7 +29,7 @@ More help, with pictures: **https://seeclap.com/en/media-server/docs** · Contac
 
 ---
 
-Published by See Apps Studio LLC. Proprietary software, all rights reserved. The licenses of the
-open-source parts ship inside each app: ffmpeg in all of them; whisper.cpp and Bergamot (subtitles
-written and translated on your computer) in the Mac and Linux apps and the server package. The
-Windows app does not write subtitles yet.
+Published by See Apps Studio LLC. Proprietary software, all rights reserved: see [LICENSE](LICENSE).
+The licenses of the open-source parts ship inside each app: ffmpeg in all of them; whisper.cpp and
+Bergamot (subtitles written and translated on your computer) in the Mac and Linux apps and the
+server package. The Windows app does not write subtitles yet.
